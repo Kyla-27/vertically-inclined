@@ -204,6 +204,36 @@ footer ul {list-style: none; padding-left: 0; margin-left: 0; color: #ffffff;}
     width: 100%;
 }
 
+.procedure-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.procedure-notes {
+    padding-left: 102px;
+}
+
+.option-row {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.option-gap {
+    margin-bottom: 24px;
+}
+
+.steps-gap {
+    margin-bottom: 64px;
+}
+
+.numbers { 
+    width: 82px;
+    height: 82px;
+}
+
 /*SCREENS*/
 
 @media screen and (max-width: 1200px) 
@@ -211,7 +241,7 @@ footer ul {list-style: none; padding-left: 0; margin-left: 0; color: #ffffff;}
     nav ul {display: flex; justify-content: space-between; gap: 40px;} /*I need to figure out a better way to do this*/
 }
 
-@media screen and (max-width: 1084px) and (min-width: 768px) 
+@media screen and (max-width: 1084px) and (min-width: 769px) 
 {
     nav {display: none;}
     .nav-link {display: none;}
